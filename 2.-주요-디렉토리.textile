@@ -1,0 +1,5 @@
+1. 가상네트워크 설정(xml) 정보
+/etc/libvirt/qemu/networks
+
+2. 가상스토리지
+/var/lib/libvirt/images
