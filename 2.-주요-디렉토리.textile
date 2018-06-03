@@ -3,3 +3,6 @@
 
 2. 가상스토리지 - VM디스크 이미지 저장소
 /var/lib/libvirt/images
+
+3. 스토리지 pool
+/etc/libvirt/storage/
