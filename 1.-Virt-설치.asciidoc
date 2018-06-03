@@ -2,11 +2,7 @@
 
 # yum groupinstall "Virtualization Host"
 
-# yum install -y virt-manager
-# yum install -y openssh-askpass
-# yum install -y  virt-install
-# yum install -y virt-viewer
-# yum install -y virt-top
+# yum install -y virt-manager openssh-askpass virt-install virt-viewer virt-top
 
 # systemctl start libvirtd
 # systemctl enable libvirtd
