@@ -1,0 +1,29 @@
+virsh migrate --live vm1 qemu+ssh://compute/system --verbose --persistent
+virsh domcapabilities            : 가상 시스템 가용성을 XML 로 출력 
+virsh domblklist vm01 --details 
+virsh -c qemu+ssh://192.168.0.10/system list
+virsh nodeinfo                   : 시스템 물리 자원 정보 확인 명령
+virsh dumpxml centos7_by_cli > /root/cli.xml
+virsh undefine centos7_by_cli
+virsh create centos7_by_cli
+
+virsh net-dumpxml isolated	Host 에 정의된 libvirt 가상네트워크 xml 설정 확인
+virsh net-define isolated.xml	Xml 설정 파일을 통한 isolated 가상네트워크 생성
+virsh net-start isolated	Isolated 가상네트워크 시작
+virsh net-list 	Isolated        가상네트워크 확인
+virsh net-autostart isolated	가상네트워크  자동시작 / 중지 설정 방
+virsh net-destroy nat	        가상 네트워크 중지
+
+
+lsmod | grep birdge       
+brctl adder tester
+brctl show
+ifconfig tester
+
+lsmod | grep tun
+ip tuntap add dev vm-vnic mode tap
+ifconfig tap
+brctl addif tester vm-vnic
+brctl delif tester vm-vnic
+ip tuntap del dev vm-vnic mode tap
+brctl delbr tester
