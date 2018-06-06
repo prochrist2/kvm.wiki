@@ -4,8 +4,8 @@
 2. 가상네트워크 설정정보 
 /etc/libvirt/qemu/networks
 
-3. 가상스토리지 - VM디스크 이미지 저장소
+3. 가상스토리지 디렉토리
 /var/lib/libvirt/images
 
-4. 스토리지 pool
+4. 스토리지 pool 정보
 /etc/libvirt/storage/
