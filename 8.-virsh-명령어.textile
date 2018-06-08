@@ -1,3 +1,13 @@
+virsh list(운용중인 VM확인)
+virsh list --all (shutdown포함 모든 VM확인)
+virsh start VM (전원on)
+virsh shutdown VM (정상종료)
+virsh destroy VM (강제종료)
+virsh undefine VM (VM 삭제) 
+※ 단, /var/lib/libvirt/images/VM.qcow2 파일은 수동 삭제 필요
+
+
+
 virsh migrate --live vm1 qemu+ssh://compute/system --verbose --persistent
 virsh domcapabilities            : 가상 시스템 가용성을 XML 로 출력 
 virsh domblklist vm01 --details 
