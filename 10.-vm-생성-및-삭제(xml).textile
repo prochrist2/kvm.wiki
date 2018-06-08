@@ -1,5 +1,0 @@
-virsh dumpxml centos7_by_cli > /root/cli.xml
-virsh undefine centos7_by_cli
-virsh create centos7_by_cli
-
-vm 저장 디렉토리 : cd /etc/libvirt/qemu
