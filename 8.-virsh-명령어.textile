@@ -45,3 +45,11 @@ brctl addif tester vm-vnic
 brctl delif tester vm-vnic
 ip tuntap del dev vm-vnic mode tap
 brctl delbr tester
+
+
+
+[root@dg_cms01 ~]# virsh domiflist osc
+인터페이스 유형       소스       모델        MAC
+-------------------------------------------------------
+vnet0      bridge     lbr-api    virtio      52:54:00:a7:d0:9a
+vnet1      bridge     lbr-mgmt   virtio      52:54:00:78:ff:a8
