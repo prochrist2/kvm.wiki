@@ -1,11 +1,13 @@
 1. 가상머신 설정정보 
 /etc/libvirt/qemu
+(xml 파일등 VM 정보 확인)
 
 2. 가상네트워크 설정정보 
 /etc/libvirt/qemu/networks
 
 3. 가상스토리지 디렉토리
 /var/lib/libvirt/images
+(raw 파일등 VM 이미지)
 
 4. 스토리지 pool 정보
 /etc/libvirt/storage/
