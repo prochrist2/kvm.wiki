@@ -23,7 +23,7 @@ virsh -c qemu+ssh://192.168.0.10/system list
 virsh nodeinfo                   : 시스템 물리 자원 정보 확인 명령
 virsh dumpxml centos7_by_cli > /root/cli.xml
 virsh undefine centos7_by_cli
-virsh create centos7_by_cli
+virsh create centos7_by_cli.xml
 
 virsh net-dumpxml isolated	Host 에 정의된 libvirt 가상네트워크 xml 설정 확인
 virsh net-define isolated.xml	Xml 설정 파일을 통한 isolated 가상네트워크 생성
