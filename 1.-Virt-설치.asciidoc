@@ -1,6 +1,6 @@
 # yum groupinfo "Virtualization Host"
 
-# yum groupinstall -7 "Virtualization Host"
+# yum groupinstall -y "Virtualization Host"
 
 # yum install -y virt-manager openssh-askpass virt-install virt-viewer virt-top libgovirt bridge-utils dejavu-lgc-sans-fonts
 
