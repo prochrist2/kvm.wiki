@@ -34,7 +34,7 @@ virsh net-destroy nat	        가상 네트워크 중지
 
 
 lsmod | grep birdge       
-brctl adder tester
+brctl addbr tester
 brctl show
 ifconfig tester
 
