@@ -6,3 +6,5 @@
 
 # systemctl restart libvirtd
 # systemctl enable libvirtd
+
+# cat /proc/cpuinfo | grep -E 'vmx|svm'
